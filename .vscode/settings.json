@@ -1,0 +1,11 @@
+
+{
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-27",
+            "path": "/Library/Java/JavaVirtualMachines/jdk-27.jdk/Contents/Home",
+            "default": true
+        }
+    ],
+    "java.configuration.detectJdksAtStart": false
+}
